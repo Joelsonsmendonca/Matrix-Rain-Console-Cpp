@@ -1,41 +1,21 @@
-# Prerequisites
-*.d
+# Visual Studio generated files
+*.suo
+*.user
+*.sln.docstates
+*.vs
+.vs/
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+build/
 
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
+# Other generated files
 *.ilk
-
-# Debugger Files
 *.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
+*.tlog
 *.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
+*.obj
+*.lib
+*.dll
